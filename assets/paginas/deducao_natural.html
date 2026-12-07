@@ -8,6 +8,12 @@
     <link rel="shortcut icon" href="../imagens/logo.png" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Exercícios sobre Dedução Natural - Lógica</title>
+
+    <style>
+        a {
+            font-size: .8rem;
+        }
+    </style>
 </head>
 <body>
     
@@ -123,6 +129,49 @@
             <p><strong>99.</strong> ¬P(a), ¬Q(a) ⊢ ¬(P(a) ∨ Q(a))</p>
             <p><strong>100.</strong> P(a) ↔ Q(a), Q(a) ↔ R(a), P(a) ⊢ R(a)</p>
             
+            <p class="credito">Feito por <a href="contribuidores.html">Paulo Henrique Alves de Almeida</a></p>
+        </article>
+        
+        <hr>
+
+        <article>
+            <h1>Lista de Exercícios - Dedução Natural: Identidade e Função<h1>
+            
+            <h2>Instruções</h2>
+            <p>Demonstre, utilizando as regras de Dedução Natural, a conclusão de cada argumento. <br>
+                Utilize as regras de introdução e eliminação dos quantificadores, introdução e eliminação <br>
+            da identidade e substituição de termos.</p>
+
+            <strong>Notação:</strong>
+            <ul>
+                <li> a, b, c: constantes individuais;
+                <li> f(x), g(x): termos funcionais;
+                <li> P, Q,R: predicados;
+                <li> x, y: variáveis individuais.
+            </ul>
+
+            <p><strong>1.</strong> a = b, P(a) ⊢ P(b)</p>
+            <p><strong>2.</strong> ∀x P(x) ⊢ P(f(a))</p>
+            <p><strong>3.</strong> ∀x(P(x) → Q(f(x))), P(a) ⊢ Q(f(a))</p>
+            <p><strong>4.</strong> ∀x(x = f(x)) ⊢ a = f(a)</p>
+            <p><strong>5.</strong> f(a) = b, P(f(a)) ⊢ P(b)</p>
+            <p><strong>6.</strong> ∀x(f(x) = x) ⊢ f(a) = a</p>
+            <p><strong>7.</strong> ∀x∀y(f(x) = f(y) → x = y), f(a) = f(b) ⊢ a = b</p>
+            <p><strong>8.</strong> ∀x P(x) ⊢ P(g(f(a)))</p>
+            <p><strong>9.</strong> ∀x(P(x) → P(f(x))), P(a) ⊢ P(f(f(a)))</p>
+            <p><strong>10.</strong> a = b, f(a) = c ⊢ f(b) = c</p>
+            <p><strong>11.</strong> ∀x(x = x) ⊢ f(a) = f(a)</p>
+            <p><strong>12.</strong> ∃x P(x), ∀x(P(x) → f(x) = a) ⊢ ∃x(f(x) = a)</p>
+            <p><strong>13.</strong> ∀x P(f(x)) ⊢ P(f(a))</p>
+            <p><strong>14.</strong> ∀x∀y(x = y → (R(x) → R(y))), R(a), a = b ⊢ R(b)</p>
+            <p><strong>15.</strong> f(a) = f(b), ∀x∀y(f(x) = f(y) → x = y) ⊢ a = b</p>
+            <p><strong>16.</strong> ∀x(f(x) = a → P(x)), f(b) = a ⊢ P(b)</p>
+            <p><strong>17.</strong> ∀x∀y(x = y → f(x) = f(y)), a = b ⊢ f(a) = f(b)</p>
+            <p><strong>18.</strong> ∀x(P(x) → Q(x)), ∃x P(f(x)) ⊢ ∃xQ(f(x))</p>
+            <p><strong>19.</strong> ∀x∃y(f(x) = y) ⊢ ∃y(f(a) = y)</p>
+            <p><strong>20.</strong> ∀x(f(x) = a), ∀x∀y(f(x) = f(y) → x = y) ⊢ a = b</p>
+
+            <p class="credito">Feito por <a href="contribuidores.html">Antonio Ferraz</a></p>
         </article>
 
     </main>
