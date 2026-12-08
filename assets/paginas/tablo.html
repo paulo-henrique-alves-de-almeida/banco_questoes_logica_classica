@@ -125,6 +125,33 @@
             
         </article>
 
+        <article>
+            <h2>Tablôs com símbolos funcionais:</h2>
+            <p><strong>1.</strong> ∀x P(x) ⊨ P(f(a))</p>
+            <p><strong>2.</strong> ∀x(P(x) → P(f(x))), P(a) ⊨ P(f(f(a)))</p>
+            <p><strong>3.</strong> ∀x P(f(x)) ⊨ ∀x P(x)</p>
+            <p><strong>4.</strong> ∃x P(f(x)) ⊨ ∃x P(x)</p>
+            <p><strong>5.</strong> ∀x R(x, f(x)) ⊨ ∀x∃y R(x, y)</p>
+            <p><strong>6.</strong> ∀x∃y R(x, y) ⊨ ∀x R(x, f(x))</p>
+            <p><strong>7.</strong> a = b ⊨ f(a) = f(b)</p>
+            <p><strong>8.</strong> f(a) = a ⊨ f(f(a)) = a</p>
+            <p><strong>9.</strong> ∀x f(x) = x ⊨ P(f(f(a))) → P(a)</p>
+            <p><strong>10.</strong> ∀x(P(x) → Q(f(x))), P(a) ⊨ Q(f(f(a)))</p>
+
+            <h2>Tablôs com identidade:</h2>
+            <p><strong>1.</strong> a = b ⊨ b = a</p>
+            <p><strong>2.</strong> a = b, b = c ⊨ a = c</p>
+            <p><strong>3.</strong> a = b, P(a) ⊨ P(b)</p>
+            <p><strong>4.</strong> ∀x(x = a ∨ x = b) ⊨ ∀x∀y x = y</p>
+            <p><strong>5.</strong> P(a), ¬P(b) ⊨ a ≠ b</p>
+            <p><strong>6.</strong> P(a), P(b) ⊨ a = b</p>
+            <p><strong>7.</strong> ∃x∃y x ≠ y ⊨ ¬∀x x = a</p>
+            <p><strong>8.</strong> ∃x P(x), ∃x ¬P(x) ⊨ ∃x∃y x ≠ y</p>
+            <p><strong>9.</strong> ∃x P(x), ∃x Q(x) ⊨ ∃x∃y x ≠ y</p>
+            <p><strong>10.</strong> ∀x∀y(R(x, y) → x = y) ⊨ ∀x R(x, x)</p>
+
+        </article>
+
     </main>
 
     <script src="../js/bancos.js"></script>
